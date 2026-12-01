@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ponmuthuramalingam S — Design Engineer portfolio</title>
+<meta name="description" content="Ponmuthuramalingam S, Design Engineer at Harita Tech Serv, Bangalore. Plastic and sheet metal part design, GD&amp;T, DFM, Creo and Windchill.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%99%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Barlow:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#E4E8E9}
+a{color:#1B2227}a:hover{color:#B3261E}
+a:focus-visible,button:focus-visible{outline:2px solid #F2685C;outline-offset:2px}
+html{scroll-behavior:smooth}
+.grid{background-color:#222B31;background-image:linear-gradient(rgba(230,234,234,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(230,234,234,.07) 1px,transparent 1px);background-size:32px 32px}
+.stage{perspective:1000px}
+.drum{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:spin 16s linear infinite}
+.drum > div{position:absolute}
+@keyframes spin{from{transform:rotateX(-16deg) rotateY(0deg)}to{transform:rotateX(-16deg) rotateY(360deg)}}
+.typed{display:inline-block;overflow:hidden;white-space:nowrap;width:0;vertical-align:bottom;animation:typing 2.2s steps(35) .5s forwards}
+@keyframes typing{to{width:35ch}}
+.caret{display:inline-block;width:.6ch;height:1.1em;background:#F2685C;vertical-align:text-bottom;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.late{opacity:0;animation:fade .6s ease 2.9s forwards}
+.rise{opacity:0;transform:translateY(18px);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes fade{to{opacity:1}}
+@keyframes rise{to{opacity:1;transform:none}}
+.dim{stroke-dasharray:1;stroke-dashoffset:0}
+@supports (animation-timeline: view()){
+.dim{stroke-dashoffset:1;animation:draw linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+.pop{animation:popin linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes popin{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+html{scroll-behavior:auto}
+.drum{animation:none;transform:rotateX(-16deg) rotateY(20deg)}
+.typed{animation:none;width:35ch}
+.caret{animation:none}
+.late,.rise,.pop{animation:none;opacity:1;transform:none}
+.dim{animation:none;stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+
+
+<div style="background: #E4E8E9; color: #1B2227; font-family: Barlow, 'Segoe UI', Arial, sans-serif; font-size: 1.0625rem; line-height: 1.55; min-height: 100vh">
+
+<!-- OPENING SCREEN -->
+<section class="grid" style="color: #E6EAEA; border-bottom: 1.5px solid #1B2227">
+<div style="max-width: 1320px; margin: 0 auto; padding: 18px 24px 28px; min-height: 44rem; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between">
+<span style="font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 0.85rem; color: #B8C1C6">ponmuthuramalingam_s.prt</span>
+<nav aria-label="Quick links" style="display: flex; flex-wrap: wrap; gap: 0 22px; font-weight: 500; font-size: 0.95rem">
+<a href="#model" style="color: #E6EAEA; text-decoration: none; padding: 10px 0">Career</a>
+<a href="#teardown" style="color: #E6EAEA; text-decoration: none; padding: 10px 0">Teardown</a>
+<a href="#learning" style="color: #E6EAEA; text-decoration: none; padding: 10px 0">Learning</a>
+<a href="#revisions" style="color: #E6EAEA; text-decoration: none; padding: 10px 0">Experience</a>
+<a href="https://github.com/Ponmuthu-Handling" target="_blank" rel="noopener" style="color: #E6EAEA; text-decoration: none; padding: 10px 0">GitHub</a>
+<a href="#publish" style="color: #F2685C; text-decoration: none; padding: 10px 0; font-weight: 600">Contact</a>
+</nav>
+</div>
+<div style="flex: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p class="rise" style="margin: 0; font-weight: 500; color: #F2685C">Design Engineer at Harita Tech Serv, Bangalore</p>
+<h1 class="rise" style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(3.25rem, 7.5vw, 6.5rem); line-height: 0.86; letter-spacing: -0.01em; color: #F6F7F6; animation-delay: .15s">Ponmuthu&#8203;ramalingam S</h1>
+<p class="rise" style="margin: 0; font-size: 1.25rem; max-width: 30rem; animation-delay: .3s">I design plastic and sheet metal parts that mold right, fit right and cost less, with a year of Whirlpool R&amp;D behind me.</p>
+<div class="rise" style="display: flex; flex-wrap: wrap; gap: 12px; animation-delay: .45s">
+<a href="#model" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #F2685C; color: #1B2227; text-decoration: none; font-weight: 600">See my work</a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sponmuthuramalingam@gmail.com&amp;su=Design%20Engineer%20opportunity" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1.5px solid #E6EAEA; color: #E6EAEA; text-decoration: none; font-weight: 600">Email me</a>
+</div>
+<div class="rise" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 30rem; padding-top: 16px; border-top: 1px solid #4F5A63; animation-delay: .6s">
+<div><div style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1; color: #F6F7F6">−10%</div><div style="font-size: 0.85rem; color: #B8C1C6">BOM cost on Mini‑Ace</div></div>
+<div><div style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1; color: #F6F7F6">23</div><div style="font-size: 0.85rem; color: #B8C1C6">Parts remodelled</div></div>
+<div><div style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1; color: #F6F7F6">Y14.5</div><div style="font-size: 0.85rem; color: #B8C1C6">GD&amp;T drawings</div></div>
+</div>
+</div>
+<div style="min-width: 0">
+<svg viewBox="0 0 620 420" role="img" aria-label="A working gear train: a red driver gear turns a large gear, which turns a third gear and drives a crank and piston" style="display: block; width: 100%; height: auto">
+<g fill="none" stroke="#4F5A63" stroke-width="1" stroke-dasharray="18 4 3 4">
+<line x1="212" y1="333" x2="330" y2="250"></line>
+<line x1="227" y1="127" x2="330" y2="250"></line>
+<line x1="300" y1="250" x2="612" y2="250"></line>
+</g>
+<path d="M420 218 H612 M420 282 H612 M612 218 V282" fill="none" stroke="#C9D0D3" stroke-width="2"></path>
+<g transform="translate(227 127) rotate({{ rotC }})"><path d="{{ gp.C }}" fill="rgba(201,208,211,.06)" stroke="#C9D0D3" stroke-width="1.8" stroke-linejoin="round"></path><circle r="40" fill="none" stroke="#C9D0D3" stroke-width="1" opacity=".5"></circle><circle r="12" fill="#222B31" stroke="#C9D0D3" stroke-width="1.8"></circle><line x1="12" y1="0" x2="40" y2="0" stroke="#C9D0D3" stroke-width="1.5"></line></g>
+<g transform="translate(330 250) rotate({{ rotB }})"><path d="{{ gp.B }}" fill="rgba(201,208,211,.06)" stroke="#E6EAEA" stroke-width="2" stroke-linejoin="round"></path><circle r="70" fill="none" stroke="#C9D0D3" stroke-width="1" opacity=".5"></circle><circle cx="0" cy="-34" r="12" fill="none" stroke="#C9D0D3" stroke-width="1.2" opacity=".6"></circle><circle cx="0" cy="34" r="12" fill="none" stroke="#C9D0D3" stroke-width="1.2" opacity=".6"></circle><circle r="16" fill="#222B31" stroke="#E6EAEA" stroke-width="2"></circle><line x1="16" y1="0" x2="56" y2="0" stroke="#E6EAEA" stroke-width="3" stroke-linecap="round"></line></g>
+<g transform="translate(212 333) rotate({{ rotA }})"><path d="{{ gp.A }}" fill="rgba(242,104,92,.12)" stroke="#F2685C" stroke-width="2" stroke-linejoin="round"></path><circle r="10" fill="#222B31" stroke="#F2685C" stroke-width="2"></circle><line x1="10" y1="0" x2="30" y2="0" stroke="#F2685C" stroke-width="2"></line></g>
+<line x1="{{ pinX }}" y1="{{ pinY }}" x2="{{ wristX }}" y2="250" stroke="#E6EAEA" stroke-width="7" stroke-linecap="round"></line>
+<rect x="{{ pistonX }}" y="223" width="52" height="54" fill="#2C373E" stroke="#E6EAEA" stroke-width="2"></rect>
+<line x1="{{ ringX }}" y1="223" x2="{{ ringX }}" y2="277" stroke="#E6EAEA" stroke-width="1" opacity=".6"></line>
+<circle cx="{{ wristX }}" cy="250" r="5" fill="#F2685C"></circle>
+<circle cx="{{ pinX }}" cy="{{ pinY }}" r="6" fill="#F2685C" stroke="#222B31" stroke-width="2"></circle>
+<g font-family="IBM Plex Mono, monospace" font-size="12" fill="#9AA5AC">
+<text x="146" y="337" text-anchor="end">Driver, 12 teeth</text>
+<text x="300" y="380">Ratio 2 : 1</text>
+<text x="300" y="44">Ratio 3 : 2</text>
+<text x="452" y="306">Crank and slider</text>
+</g>
+</svg>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between">
+<a href="#model" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: #B8C1C6; text-decoration: none; font-size: 0.95rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>Scroll to explore my career</a>
+<button type="button" data-on-click="{{ toggleSpin }}" style="min-height: 44px; padding: 0 16px; border: 1.5px solid #E6EAEA; background: transparent; color: #E6EAEA; font: 600 0.92rem Barlow, sans-serif; cursor: pointer">{{ spinLabel }}</button>
+</div>
+</div>
+</section>
+
+<!-- WORKSPACE HERO -->
+<div style="max-width: 1320px; margin: 0 auto; padding: 56px 16px 0">
+<div style="border: 1.5px solid #1B2227; background: #F3F5F5; box-shadow: 8px 8px 0 #1B2227">
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; padding: 8px 14px; background: #1B2227; color: #E6EAEA; font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 0.85rem">
+<span>ponmuthuramalingam_s.prt</span>
+<span style="color: #B8C1C6">Design Engineer, Harita Tech Serv, Bangalore</span>
+</div>
+
+<nav aria-label="Sections" style="display: flex; flex-wrap: wrap; border-bottom: 1.5px solid #1B2227; background: #DCE1E3; font-weight: 600; font-size: 0.95rem">
+<a href="#model" style="padding: 12px 20px; text-decoration: none; background: #F3F5F5; border-right: 1px solid #BFC6CA">Model</a>
+<a href="#analysis" style="padding: 12px 20px; text-decoration: none; border-right: 1px solid #BFC6CA">Results</a>
+<a href="#teardown" style="padding: 12px 20px; text-decoration: none; border-right: 1px solid #BFC6CA">Teardown</a>
+<a href="#learning" style="padding: 12px 20px; text-decoration: none; border-right: 1px solid #BFC6CA">Learning</a>
+<a href="#revisions" style="padding: 12px 20px; text-decoration: none; border-right: 1px solid #BFC6CA">Experience</a>
+<a href="#notes" style="padding: 12px 20px; text-decoration: none; border-right: 1px solid #BFC6CA">Skills</a>
+<a href="#publish" style="padding: 12px 20px; text-decoration: none; color: #B3261E">Contact</a>
+</nav>
+
+<div id="model" style="display: flex; flex-wrap: wrap">
+
+<div style="flex: 1 1 290px; min-width: 0; border-right: 1px solid #BFC6CA; padding: 16px 0">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 0 16px 12px">
+<p style="margin: 0; font-weight: 600; font-size: 0.95rem">Career</p>
+<p style="margin: 0; font-size: 0.8rem; color: #4F5A63">Newest first</p>
+</div>
+<div role="group" aria-label="Career, newest first" style="position: relative; display: flex; flex-direction: column; gap: 4px; padding: 0 12px">
+<span aria-hidden="true" style="position: absolute; left: 39px; top: 18px; bottom: 30px; width: 2px; background: #BFC6CA"></span>
+<sc-for list="{{ feats }}" as="f" hint-placeholder-count="6">
+<button type="button" data-on-click="{{ f.pick }}" aria-pressed="{{ f.pressed }}" style="position: relative; z-index: 1; display: grid; grid-template-columns: 40px minmax(0, 1fr); align-items: start; width: calc(100% - {{ f.ml }}px); margin-left: {{ f.ml }}px; padding: 10px 10px 10px 6px; text-align: left; border: 1.5px solid {{ f.border }}; background: {{ f.bg }}; box-shadow: {{ f.shadow }}; color: #1B2227; font: inherit; cursor: pointer; transition: background 160ms, box-shadow 160ms">
+<span style="display: flex; justify-content: center; padding-top: 5px"><span style="display: block; width: {{ f.ns }}px; height: {{ f.ns }}px; border-radius: {{ f.nr }}; border: 2px solid {{ f.nc }}; background: {{ f.nf }}; transform: rotate({{ f.rot }}deg)"></span></span>
+<span style="display: flex; flex-direction: column; gap: 1px; min-width: 0">
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px"><span style="font-weight: 600; font-size: {{ f.fs }}; line-height: 1.25">{{ f.label }}</span><sc-if value="{{ f.current }}" hint-placeholder-val="{{ false }}"><span style="font-size: 0.72rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; background: #DDF1E2; color: #1E6B34">Current</span></sc-if></span>
+<span style="font-size: 0.88rem; color: #4F5A63; line-height: 1.35">{{ f.role }}</span>
+<span style="font-size: 0.8rem; color: #4F5A63; font-variant-numeric: tabular-nums">{{ f.date }}</span>
+</span>
+</button>
+</sc-for>
+</div>
+<div style="margin: 14px 12px 0; padding-top: 12px; border-top: 1px dashed #BFC6CA">
+<sc-for list="{{ others }}" as="f" hint-placeholder-count="1">
+<button type="button" data-on-click="{{ f.pick }}" aria-pressed="{{ f.pressed }}" style="position: relative; z-index: 1; display: grid; grid-template-columns: 40px minmax(0, 1fr); align-items: start; width: calc(100% - {{ f.ml }}px); margin-left: {{ f.ml }}px; padding: 10px 10px 10px 6px; text-align: left; border: 1.5px solid {{ f.border }}; background: {{ f.bg }}; box-shadow: {{ f.shadow }}; color: #1B2227; font: inherit; cursor: pointer; transition: background 160ms, box-shadow 160ms">
+<span style="display: flex; justify-content: center; padding-top: 5px"><span style="display: block; width: {{ f.ns }}px; height: {{ f.ns }}px; border-radius: {{ f.nr }}; border: 2px solid {{ f.nc }}; background: {{ f.nf }}; transform: rotate({{ f.rot }}deg)"></span></span>
+<span style="display: flex; flex-direction: column; gap: 1px; min-width: 0">
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px"><span style="font-weight: 600; font-size: {{ f.fs }}; line-height: 1.25">{{ f.label }}</span><sc-if value="{{ f.current }}" hint-placeholder-val="{{ false }}"><span style="font-size: 0.72rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; background: #DDF1E2; color: #1E6B34">Current</span></sc-if></span>
+<span style="font-size: 0.88rem; color: #4F5A63; line-height: 1.35">{{ f.role }}</span>
+<span style="font-size: 0.8rem; color: #4F5A63; font-variant-numeric: tabular-nums">{{ f.date }}</span>
+</span>
+</button>
+</sc-for>
+</div>
+<p style="margin: 14px 16px 0; font-size: 0.85rem; color: #4F5A63">Select any item to see the details.</p>
+</div>
+
+<div class="grid" style="flex: 999 1 520px; min-width: 0; position: relative; color: #E6EAEA; min-height: 560px; display: flex; flex-direction: column; justify-content: space-between; padding: 28px; overflow: hidden">
+<div style="position: relative; z-index: 2; max-width: 20rem">
+<h2 style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(2rem, 4vw, 3rem); line-height: 1; color: #F6F7F6">Career, inspected</h2>
+<p style="margin: 12px 0 0; color: #C9D0D3">Pick an item on the left. Its details appear on the right.</p>
+</div>
+
+<svg viewBox="0 0 400 440" role="img" aria-label="A cam and follower: an off-centre cam lifts a spring-loaded follower as it turns" style="position: absolute; right: 4%; top: 50%; transform: translateY(-50%); width: min(360px, 50%); height: auto; z-index: 1">
+<g stroke="#4F5A63" stroke-width="1.2"><line x1="150" y1="70" x2="250" y2="70"></line><line x1="156" y1="70" x2="146" y2="58"></line><line x1="176" y1="70" x2="166" y2="58"></line><line x1="236" y1="70" x2="226" y2="58"></line><line x1="256" y1="70" x2="246" y2="58"></line></g>
+<rect x="190" y="{{ cam.rodY }}" width="20" height="170" fill="#2C373E" stroke="#E6EAEA" stroke-width="2"></rect>
+<rect x="168" y="70" width="64" height="26" fill="#222B31" stroke="#C9D0D3" stroke-width="2"></rect>
+<path d="{{ cam.spring }}" fill="none" stroke="#9AA5AC" stroke-width="2" stroke-linejoin="round"></path>
+<rect x="140" y="{{ cam.plateY }}" width="120" height="12" fill="#2C373E" stroke="#E6EAEA" stroke-width="2"></rect>
+<line x1="200" y1="300" x2="200" y2="410" stroke="#4F5A63" stroke-width="1" stroke-dasharray="18 4 3 4"></line>
+<g transform="translate(200 300) rotate({{ cam.rot }})"><circle cx="30" cy="0" r="70" fill="rgba(242,104,92,.12)" stroke="#F2685C" stroke-width="2"></circle><circle r="10" fill="#222B31" stroke="#F2685C" stroke-width="2"></circle><line x1="10" y1="0" x2="30" y2="0" stroke="#F2685C" stroke-width="2"></line></g>
+<g font-family="IBM Plex Mono, monospace" font-size="12" fill="#9AA5AC"><text x="200" y="432" text-anchor="middle">Cam and follower</text><text x="268" y="{{ cam.labelY }}">Lift</text></g>
+</svg>
+<div style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 16px; align-items: end; justify-content: space-between">
+<svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true">
+<g stroke-width="2" fill="none"><line x1="14" y1="58" x2="62" y2="58" stroke="#F2685C"></line><line x1="14" y1="58" x2="14" y2="10" stroke="#E6EAEA"></line><line x1="14" y1="58" x2="40" y2="34" stroke="#9AA5AC"></line></g>
+<g font-family="IBM Plex Mono, monospace" font-size="11" fill="#E6EAEA"><text x="62" y="70">X</text><text x="20" y="12">Y</text><text x="44" y="32">Z</text></g>
+</svg>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" data-on-click="{{ toggleSpin }}" style="min-height: 44px; padding: 0 16px; border: 1.5px solid #E6EAEA; background: transparent; color: #E6EAEA; font: 600 0.92rem Barlow, sans-serif; cursor: pointer">{{ spinLabel }}</button>
+<a href="#teardown" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; background: #F2685C; color: #1B2227; text-decoration: none; font-weight: 600; font-size: 0.92rem">Open the teardown</a>
+</div>
+</div>
+</div>
+
+<div style="flex: 1 1 270px; min-width: 0; border-left: 1px solid #BFC6CA; padding: 14px 18px; display: flex; flex-direction: column; gap: 12px" aria-live="polite">
+<p style="margin: 0; font-weight: 600; font-size: 0.9rem; color: #4F5A63">Feature properties</p>
+<div style="border: 1px solid #BFC6CA; background: #FFFFFF">
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); border-bottom: 1px solid #DCE1E3"><span style="padding: 8px 10px; color: #4F5A63; font-size: 0.88rem">Type</span><span style="padding: 8px 10px; font-weight: 600">{{ cur.type }}</span></div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr); border-bottom: 1px solid #DCE1E3"><span style="padding: 8px 10px; color: #4F5A63; font-size: 0.88rem">Name</span><span style="padding: 8px 10px; font-weight: 600">{{ cur.label }}</span></div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr)"><span style="padding: 8px 10px; color: #4F5A63; font-size: 0.88rem">When</span><span style="padding: 8px 10px; font-weight: 600">{{ cur.date }}</span></div>
+</div>
+<p style="margin: 0; font-size: 1.02rem">{{ cur.text }}</p>
+<p style="margin: auto 0 0; padding-top: 10px; border-top: 1px dashed #BFC6CA; font-size: 0.9rem; color: #4F5A63">{{ cur.note }}</p>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; justify-content: space-between; padding: 10px 14px; border-top: 1.5px solid #1B2227; background: #1B2227; color: #E6EAEA; font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 0.85rem">
+<span><span style="color: #F2685C">› </span><span class="typed">regenerate ponmuthuramalingam_s.prt</span><span class="caret"></span></span>
+<span class="late" style="color: #A8E0B5">Regenerated. 7 features, 0 failures. Mechanism running.</span>
+</div>
+</div>
+</div>
+
+<!-- RESULTS -->
+<section id="analysis" style="max-width: 1320px; margin: 0 auto; padding: 96px 16px 40px">
+<h2 style="margin: 0 0 8px; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1">Analysis results</h2>
+<p style="margin: 0 0 40px; font-size: 1.15rem; max-width: 38rem">Measured on Whirlpool’s Mini‑Ace semi‑automatic washer, which I remodelled end to end.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px">
+<div class="pop" style="background: #F3F5F5; border: 1.5px solid #1B2227; padding: 22px 24px">
+<svg viewBox="0 0 300 130" aria-hidden="true" style="width: 100%; height: auto; display: block">
+<path d="M60 112 A90 90 0 0 1 240 112" fill="none" stroke="#1B2227" stroke-width="2"></path>
+<path d="M120.3 20.7 A96 96 0 0 1 179.7 20.7" fill="none" stroke="#B3261E" stroke-width="5"></path>
+<g stroke="#1B2227" stroke-width="1.6"><line x1="60.0" y1="112.0" x2="70.0" y2="112.0"></line><line x1="64.4" y1="84.2" x2="69.2" y2="85.7"></line><line x1="77.2" y1="59.1" x2="81.2" y2="62.0"></line><line x1="97.1" y1="39.2" x2="100.0" y2="43.2"></line><line x1="122.2" y1="26.4" x2="123.7" y2="31.2"></line><line x1="150.0" y1="22.0" x2="150.0" y2="32.0"></line><line x1="177.8" y1="26.4" x2="176.3" y2="31.2"></line><line x1="202.9" y1="39.2" x2="200.0" y2="43.2"></line><line x1="222.8" y1="59.1" x2="218.8" y2="62.0"></line><line x1="235.6" y1="84.2" x2="230.8" y2="85.7"></line><line x1="240.0" y1="112.0" x2="230.0" y2="112.0"></line></g>
+<g font-family="IBM Plex Mono, monospace" font-size="11" fill="#4F5A63"><text x="84.0" y="116.0" text-anchor="start">80</text><text x="150.0" y="50.0" text-anchor="middle">90</text><text x="216.0" y="116.0" text-anchor="end">100</text></g>
+<line x1="150" y1="112" x2="{{ res.nx }}" y2="{{ res.ny }}" stroke="#B3261E" stroke-width="3" stroke-linecap="round"></line>
+<circle cx="150" cy="112" r="7" fill="#1B2227"></circle>
+<text x="296" y="126" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="11" fill="#4F5A63">BOM index {{ res.v }}</text>
+</svg>
+<p style="margin: 14px 0 0; color: #4F5A63; font-size: 0.92rem">Cost analysis</p>
+<div style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 4.25rem; line-height: 1">−10% BOM</div>
+<p style="margin: 6px 0 0">Cheaper materials and simpler parts, with quality targets still met.</p>
+</div>
+<div class="pop" style="background: #F3F5F5; border: 1.5px solid #1B2227; padding: 22px 24px">
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 18px; height: 130px">
+<svg width="76" height="76" viewBox="-40 -40 80 80" style="flex: none"><g transform="rotate({{ res.grot }})"><path d="{{ gp.K }}" fill="rgba(27,34,39,.06)" stroke="#1B2227" stroke-width="1.8" stroke-linejoin="round"></path><circle r="7" fill="#F3F5F5" stroke="#1B2227" stroke-width="1.8"></circle><line x1="7" y1="0" x2="20" y2="0" stroke="#1B2227" stroke-width="1.8"></line></g></svg>
+<div style="display: flex; gap: 4px; padding: 6px; background: #1B2227">
+<div style="width: 46px; height: 64px; overflow: hidden; background: #F6F7F6"><div style="display: flex; flex-direction: column; transform: translateY({{ res.tensY }}px); transition: transform 240ms cubic-bezier(.3,.7,.3,1)"><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">0</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">1</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">2</span></div></div>
+<div style="width: 46px; height: 64px; overflow: hidden; background: #F6F7F6"><div style="display: flex; flex-direction: column; transform: translateY({{ res.unitsY }}px); transition: transform 240ms cubic-bezier(.3,.7,.3,1)"><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">0</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">1</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">2</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">3</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">4</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">5</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">6</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">7</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">8</span><span style="height: 64px; display: flex; align-items: center; justify-content: center; font: 800 2.6rem 'Barlow Condensed', sans-serif">9</span></div></div>
+</div>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #4F5A63; line-height: 1.4">Part<br>counter</span>
+</div>
+<p style="margin: 14px 0 0; color: #4F5A63; font-size: 0.92rem">Scope</p>
+<div style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 4.25rem; line-height: 1">23 parts</div>
+<p style="margin: 6px 0 0">Top frame, tub, under base and twenty more, owned through to production.</p>
+</div>
+<div class="pop" style="background: #F3F5F5; border: 1.5px solid #1B2227; padding: 22px 24px">
+<svg viewBox="0 0 300 130" aria-hidden="true" style="width: 100%; height: auto; display: block">
+<rect x="20" y="40" width="268" height="18" fill="#F6F7F6" stroke="#1B2227" stroke-width="1.8"></rect>
+<g stroke="#1B2227" stroke-width="1"><line x1="60" y1="40" x2="60" y2="50"></line><line x1="66" y1="40" x2="66" y2="46"></line><line x1="72" y1="40" x2="72" y2="46"></line><line x1="78" y1="40" x2="78" y2="46"></line><line x1="84" y1="40" x2="84" y2="46"></line><line x1="90" y1="40" x2="90" y2="50"></line><line x1="96" y1="40" x2="96" y2="46"></line><line x1="102" y1="40" x2="102" y2="46"></line><line x1="108" y1="40" x2="108" y2="46"></line><line x1="114" y1="40" x2="114" y2="46"></line><line x1="120" y1="40" x2="120" y2="50"></line><line x1="126" y1="40" x2="126" y2="46"></line><line x1="132" y1="40" x2="132" y2="46"></line><line x1="138" y1="40" x2="138" y2="46"></line><line x1="144" y1="40" x2="144" y2="46"></line><line x1="150" y1="40" x2="150" y2="50"></line><line x1="156" y1="40" x2="156" y2="46"></line><line x1="162" y1="40" x2="162" y2="46"></line><line x1="168" y1="40" x2="168" y2="46"></line><line x1="174" y1="40" x2="174" y2="46"></line><line x1="180" y1="40" x2="180" y2="50"></line><line x1="186" y1="40" x2="186" y2="46"></line><line x1="192" y1="40" x2="192" y2="46"></line><line x1="198" y1="40" x2="198" y2="46"></line><line x1="204" y1="40" x2="204" y2="46"></line><line x1="210" y1="40" x2="210" y2="50"></line><line x1="216" y1="40" x2="216" y2="46"></line><line x1="222" y1="40" x2="222" y2="46"></line><line x1="228" y1="40" x2="228" y2="46"></line><line x1="234" y1="40" x2="234" y2="46"></line><line x1="240" y1="40" x2="240" y2="50"></line><line x1="246" y1="40" x2="246" y2="46"></line><line x1="252" y1="40" x2="252" y2="46"></line><line x1="258" y1="40" x2="258" y2="46"></line><line x1="264" y1="40" x2="264" y2="46"></line><line x1="270" y1="40" x2="270" y2="50"></line></g>
+<path d="M44 40 V22 H60 V40 M44 58 V112 L60 104 V58" fill="#E4E8E9" stroke="#1B2227" stroke-width="1.8" stroke-linejoin="round"></path>
+<g style="transform: translateX({{ res.jaw }}px); transition: transform 120ms linear">
+<path d="M60 40 V22 H76 V40 M60 58 V104 L76 112 V58" fill="rgba(179,38,30,.12)" stroke="#B3261E" stroke-width="1.8" stroke-linejoin="round"></path>
+<rect x="60" y="34" width="70" height="30" fill="none" stroke="#B3261E" stroke-width="1.8"></rect>
+<rect x="80" y="66" width="62" height="22" fill="#1B2227"></rect>
+<text x="111" y="82" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#A8E0B5">{{ res.read }}</text>
+</g>
+<text x="296" y="126" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="11" fill="#4F5A63">Residue gap, mm</text>
+</svg>
+<p style="margin: 14px 0 0; color: #4F5A63; font-size: 0.92rem">Quality</p>
+<div style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 4.25rem; line-height: 1">0 patches</div>
+<p style="margin: 6px 0 0">Detergent residue after my Dynamix dispenser redesign.</p>
+</div>
+</div>
+</section>
+
+<div aria-hidden="true" style="max-width: 1320px; margin: 0 auto; padding: 48px 16px 0">
+<svg viewBox="0 0 1200 130" style="display: block; width: 100%; height: auto">
+<text x="0" y="16" font-family="IBM Plex Mono, monospace" font-size="12" fill="#4F5A63">Rack and pinion</text>
+<path d="{{ gp.rack }}" fill="#F3F5F5" stroke="#1B2227" stroke-width="1.6" stroke-linejoin="round"></path>
+<g transform="translate({{ rp.x }} 54) rotate({{ rp.rot }})"><path d="{{ gp.P }}" fill="rgba(179,38,30,.1)" stroke="#B3261E" stroke-width="1.8" stroke-linejoin="round"></path><circle r="9" fill="#EEF0EE" stroke="#B3261E" stroke-width="1.8"></circle><line x1="9" y1="0" x2="24" y2="0" stroke="#B3261E" stroke-width="1.8"></line></g>
+</svg>
+</div>
+
+<!-- TEARDOWN -->
+<section id="teardown" style="max-width: 1320px; margin: 0 auto; padding: 72px 16px 40px">
+<div class="grid" style="border: 1.5px solid #1B2227; color: #E6EAEA; padding: 48px 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: end; justify-content: space-between; margin-bottom: 36px">
+<div style="max-width: 40rem">
+<h2 style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1; color: #F6F7F6">Mini‑Ace teardown</h2>
+<p style="margin: 12px 0 0; font-size: 1.15rem">Explode the assembly, then pick a part to see what I changed.</p>
+</div>
+<button type="button" data-on-click="{{ toggleExplode }}" style="min-height: 52px; padding: 0 28px; background: #F2685C; color: #1B2227; border: 0; font: 600 1.05rem Barlow, sans-serif; cursor: pointer">{{ explodeLabel }}</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 40px; align-items: center">
+<div style="border: 1px solid #4F5A63; padding: 12px; background: rgba(27,34,39,.6)">
+<svg viewBox="0 0 520 640" role="img" aria-label="Schematic exploded view of a washing machine; the selected part is highlighted" style="display: block; width: 100%; height: auto">
+<g fill="none" stroke-width="2">
+<g style="transform: {{ t.inlet }}; transition: transform 800ms cubic-bezier(.2,.8,.2,1)" stroke="{{ c.inlet }}"><rect x="150" y="190" width="220" height="22"></rect><circle cx="335" cy="201" r="5"></circle></g>
+<g style="transform: {{ t.frame }}; transition: transform 800ms cubic-bezier(.2,.8,.2,1) 40ms" stroke="{{ c.frame }}"><rect x="130" y="212" width="260" height="30"></rect></g>
+<g style="transform: {{ t.dispenser }}; transition: transform 800ms cubic-bezier(.2,.8,.2,1) 80ms" stroke="{{ c.dispenser }}"><rect x="196" y="218" width="44" height="16"></rect><line x1="206" y1="226" x2="230" y2="226"></line></g>
+<g style="transform: {{ t.hinge }}; transition: transform 800ms cubic-bezier(.2,.8,.2,1) 80ms" stroke="{{ c.hinge }}"><path d="M352 218 h26 v16 h-10 v-8 h-16 z"></path></g>
+<g style="transform: {{ t.basket }}; transition: transform 800ms cubic-bezier(.2,.8,.2,1) 120ms" stroke="{{ c.basket }}"><rect x="175" y="252" width="170" height="12" rx="6"></rect><path d="M182 264 V430 Q182 456 208 456 H312 Q338 456 338 430 V264"></path><line x1="210" y1="300" x2="210" y2="420" stroke-dasharray="3 7"></line><line x1="260" y1="300" x2="260" y2="430" stroke-dasharray="3 7"></line><line x1="310" y1="300" x2="310" y2="420" stroke-dasharray="3 7"></line></g>
+<g style="transform: {{ t.tub }}; transition: transform 800ms cubic-bezier(.2,.8,.2,1) 160ms" stroke="{{ c.frame }}"><path d="M160 246 V450 Q160 480 190 480 H330 Q360 480 360 450 V246"></path></g>
+<g style="transform: {{ t.lint }}; transition: transform 800ms cubic-bezier(.2,.8,.2,1) 200ms" stroke="{{ c.lint }}"><rect x="344" y="300" width="14" height="64" rx="3"></rect><line x1="351" y1="310" x2="351" y2="354" stroke-dasharray="2 4"></line></g>
+<g style="transform: {{ t.base }}; transition: transform 800ms cubic-bezier(.2,.8,.2,1) 240ms" stroke="{{ c.frame }}"><rect x="140" y="482" width="240" height="22"></rect><rect x="156" y="504" width="20" height="8"></rect><rect x="344" y="504" width="20" height="8"></rect></g>
+</g>
+<line x1="260" y1="40" x2="260" y2="620" stroke="#4F5A63" stroke-width="1" stroke-dasharray="22 5 3 5"></line>
+<text x="16" y="628" font-family="Barlow, sans-serif" font-size="13" fill="#9AA5AC">Schematic, not to scale</text>
+</svg>
+</div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div role="group" aria-label="Choose a part" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ parts }}" as="p" hint-placeholder-count="6">
+<button type="button" data-on-click="{{ p.pick }}" aria-pressed="{{ p.pressed }}" style="min-height: 44px; padding: 0 16px; border: 1.5px solid {{ p.border }}; background: {{ p.bg }}; color: {{ p.fg }}; font: 500 0.95rem Barlow, sans-serif; cursor: pointer; transition: background 200ms">{{ p.name }}</button>
+</sc-for>
+</div>
+<div aria-live="polite" style="border-left: 4px solid #F2685C; padding: 8px 0 8px 24px; min-height: 140px">
+<p style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 2rem; line-height: 1.1; color: #F6F7F6">{{ part.name }}</p>
+<p style="margin: 10px 0 0; font-size: 1.15rem; max-width: 30rem">{{ part.did }}</p>
+</div>
+<p style="margin: 0; color: #B8C1C6; max-width: 32rem">Across every part: cheaper materials that still pass design and quality checks, reviewed with the factory, suppliers and toolmakers through to mass production.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- LEARNING GEARBOX -->
+<section id="learning" style="max-width: 1320px; margin: 0 auto; padding: 72px 16px 40px">
+<div class="grid" style="border: 1.5px solid #1B2227; color: #E6EAEA; padding: 48px 32px 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px 48px; align-items: end; justify-content: space-between">
+<div style="max-width: 40rem">
+<p style="margin: 0 0 8px; color: #F2685C; font-weight: 600">How I learn</p>
+<h2 style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1; color: #F6F7F6">The learning gearbox</h2>
+<p style="margin: 14px 0 0; font-size: 1.15rem">Every new skill meshes with the one before it. Seven engaged so far, across four disciplines, and one gear still waiting.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; min-width: min(100%, 360px)">
+<div><div style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 2.6rem; line-height: 1; color: #F6F7F6">4</div><div style="font-size: 0.85rem; color: #B8C1C6">Disciplines crossed</div></div>
+<div><div style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 2.6rem; line-height: 1; color: #F6F7F6">3</div><div style="font-size: 0.85rem; color: #B8C1C6">CAD platforms</div></div>
+<div><div style="font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 2.6rem; line-height: 1; color: #F6F7F6">4</div><div style="font-size: 0.85rem; color: #B8C1C6">Languages</div></div>
+</div>
+</div>
+
+<div style="overflow-x: auto; margin: 8px -8px 0; padding: 0 8px">
+<svg viewBox="0 -75 960 415" role="img" aria-label="A gear train of skills I have learned, each new gear meshing with the last; the final gear, your product, waits to engage" style="display: block; width: 100%; min-width: 760px; height: auto">
+<g style="transform: {{ lg.t0 }}; opacity: {{ lg.o0 }}; transition: transform 600ms cubic-bezier(.2,.8,.2,1), opacity 400ms">
+<g transform="translate(96.0 200.0) rotate({{ lg.r0 }})"><path d="M60.50 -9.58 L61.03 -5.19 L76.94 -3.14 L76.94 3.14 L61.03 5.19 L60.50 9.58 L59.65 13.92 L74.14 20.78 L72.20 26.76 L56.44 23.79 L54.57 27.81 L52.42 31.67 L64.09 42.68 L60.39 47.77 L46.32 40.07 L43.31 43.31 L40.07 46.32 L47.77 60.39 L42.68 64.09 L31.67 52.42 L27.81 54.57 L23.79 56.44 L26.76 72.20 L20.78 74.14 L13.92 59.65 L9.58 60.50 L5.19 61.03 L3.14 76.94 L-3.14 76.94 L-5.19 61.03 L-9.58 60.50 L-13.92 59.65 L-20.78 74.14 L-26.76 72.20 L-23.79 56.44 L-27.81 54.57 L-31.67 52.42 L-42.68 64.09 L-47.77 60.39 L-40.07 46.32 L-43.31 43.31 L-46.32 40.07 L-60.39 47.77 L-64.09 42.68 L-52.42 31.67 L-54.57 27.81 L-56.44 23.79 L-72.20 26.76 L-74.14 20.78 L-59.65 13.92 L-60.50 9.58 L-61.03 5.19 L-76.94 3.14 L-76.94 -3.14 L-61.03 -5.19 L-60.50 -9.58 L-59.65 -13.92 L-74.14 -20.78 L-72.20 -26.76 L-56.44 -23.79 L-54.57 -27.81 L-52.42 -31.67 L-64.09 -42.68 L-60.39 -47.77 L-46.32 -40.07 L-43.31 -43.31 L-40.07 -46.32 L-47.77 -60.39 L-42.68 -64.09 L-31.67 -52.42 L-27.81 -54.57 L-23.79 -56.44 L-26.76 -72.20 L-20.78 -74.14 L-13.92 -59.65 L-9.58 -60.50 L-5.19 -61.03 L-3.14 -76.94 L3.14 -76.94 L5.19 -61.03 L9.58 -60.50 L13.92 -59.65 L20.78 -74.14 L26.76 -72.20 L23.79 -56.44 L27.81 -54.57 L31.67 -52.42 L42.68 -64.09 L47.77 -60.39 L40.07 -46.32 L43.31 -43.31 L46.32 -40.07 L60.39 -47.77 L64.09 -42.68 L52.42 -31.67 L54.57 -27.81 L56.44 -23.79 L72.20 -26.76 L74.14 -20.78 L59.65 -13.92 Z" fill="rgba(201,208,211,.06)" stroke="{{ lg.c0 }}" stroke-width="2" stroke-dasharray="{{ lg.d0 }}" stroke-linejoin="round"></path><circle r="43.4" fill="none" stroke="{{ lg.c0 }}" stroke-width="1" opacity=".45"></circle><circle r="12.6" fill="#222B31" stroke="{{ lg.c0 }}" stroke-width="2"></circle><line x1="12.6" y1="0" x2="43.4" y2="0" stroke="{{ lg.c0 }}" stroke-width="2"></line></g>
+<text x="96.0" y="303.0" text-anchor="middle" font-family="Barlow, sans-serif" font-size="17" font-weight="600" fill="#F6F7F6">Mechanisms</text>
+<text x="96.0" y="321.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#9AA5AC">B.E. Manufacturing</text>
+</g><g style="transform: {{ lg.t1 }}; opacity: {{ lg.o1 }}; transition: transform 600ms cubic-bezier(.2,.8,.2,1), opacity 400ms">
+<g transform="translate(196.7 150.9) rotate({{ lg.r1 }})"><path d="M32.12 -8.61 L32.92 -4.68 L48.89 -3.33 L48.89 3.33 L32.92 4.68 L32.12 8.61 L30.85 12.40 L44.00 21.56 L40.67 27.33 L26.17 20.52 L23.51 23.51 L20.52 26.17 L27.33 40.67 L21.56 44.00 L12.40 30.85 L8.61 32.12 L4.68 32.92 L3.33 48.89 L-3.33 48.89 L-4.68 32.92 L-8.61 32.12 L-12.40 30.85 L-21.56 44.00 L-27.33 40.67 L-20.52 26.17 L-23.51 23.51 L-26.17 20.52 L-40.67 27.33 L-44.00 21.56 L-30.85 12.40 L-32.12 8.61 L-32.92 4.68 L-48.89 3.33 L-48.89 -3.33 L-32.92 -4.68 L-32.12 -8.61 L-30.85 -12.40 L-44.00 -21.56 L-40.67 -27.33 L-26.17 -20.52 L-23.51 -23.51 L-20.52 -26.17 L-27.33 -40.67 L-21.56 -44.00 L-12.40 -30.85 L-8.61 -32.12 L-4.68 -32.92 L-3.33 -48.89 L3.33 -48.89 L4.68 -32.92 L8.61 -32.12 L12.40 -30.85 L21.56 -44.00 L27.33 -40.67 L20.52 -26.17 L23.51 -23.51 L26.17 -20.52 L40.67 -27.33 L44.00 -21.56 L30.85 -12.40 Z" fill="rgba(201,208,211,.06)" stroke="{{ lg.c1 }}" stroke-width="2" stroke-dasharray="{{ lg.d1 }}" stroke-linejoin="round"></path><circle r="26.0" fill="none" stroke="{{ lg.c1 }}" stroke-width="1" opacity=".45"></circle><circle r="8.0" fill="#222B31" stroke="{{ lg.c1 }}" stroke-width="2"></circle><line x1="8.0" y1="0" x2="26.0" y2="0" stroke="{{ lg.c1 }}" stroke-width="2"></line></g>
+<text x="196.7" y="71.9" text-anchor="middle" font-family="Barlow, sans-serif" font-size="17" font-weight="600" fill="#F6F7F6">Android app</text>
+<text x="196.7" y="89.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#9AA5AC">Final‑year project</text>
+</g><g style="transform: {{ lg.t2 }}; opacity: {{ lg.o2 }}; transition: transform 600ms cubic-bezier(.2,.8,.2,1), opacity 400ms">
+<g transform="translate(284.7 193.9) rotate({{ lg.r2 }})"><path d="M46.34 -9.22 L46.98 -5.00 L62.92 -3.21 L62.92 3.21 L46.98 5.00 L46.34 9.22 L45.32 13.36 L59.36 21.11 L56.90 27.05 L41.49 22.60 L39.29 26.25 L36.76 29.69 L46.76 42.22 L42.22 46.76 L29.69 36.76 L26.25 39.29 L22.60 41.49 L27.05 56.90 L21.11 59.36 L13.36 45.32 L9.22 46.34 L5.00 46.98 L3.21 62.92 L-3.21 62.92 L-5.00 46.98 L-9.22 46.34 L-13.36 45.32 L-21.11 59.36 L-27.05 56.90 L-22.60 41.49 L-26.25 39.29 L-29.69 36.76 L-42.22 46.76 L-46.76 42.22 L-36.76 29.69 L-39.29 26.25 L-41.49 22.60 L-56.90 27.05 L-59.36 21.11 L-45.32 13.36 L-46.34 9.22 L-46.98 5.00 L-62.92 3.21 L-62.92 -3.21 L-46.98 -5.00 L-46.34 -9.22 L-45.32 -13.36 L-59.36 -21.11 L-56.90 -27.05 L-41.49 -22.60 L-39.29 -26.25 L-36.76 -29.69 L-46.76 -42.22 L-42.22 -46.76 L-29.69 -36.76 L-26.25 -39.29 L-22.60 -41.49 L-27.05 -56.90 L-21.11 -59.36 L-13.36 -45.32 L-9.22 -46.34 L-5.00 -46.98 L-3.21 -62.92 L3.21 -62.92 L5.00 -46.98 L9.22 -46.34 L13.36 -45.32 L21.11 -59.36 L27.05 -56.90 L22.60 -41.49 L26.25 -39.29 L29.69 -36.76 L42.22 -46.76 L46.76 -42.22 L36.76 -29.69 L39.29 -26.25 L41.49 -22.60 L56.90 -27.05 L59.36 -21.11 L45.32 -13.36 Z" fill="rgba(201,208,211,.06)" stroke="{{ lg.c2 }}" stroke-width="2" stroke-dasharray="{{ lg.d2 }}" stroke-linejoin="round"></path><circle r="34.7" fill="none" stroke="{{ lg.c2 }}" stroke-width="1" opacity=".45"></circle><circle r="10.1" fill="#222B31" stroke="{{ lg.c2 }}" stroke-width="2"></circle><line x1="10.1" y1="0" x2="34.7" y2="0" stroke="{{ lg.c2 }}" stroke-width="2"></line></g>
+<text x="284.7" y="282.9" text-anchor="middle" font-family="Barlow, sans-serif" font-size="17" font-weight="600" fill="#F6F7F6">Supply chain</text>
+<text x="284.7" y="300.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#9AA5AC">Rutgers course</text>
+</g><g style="transform: {{ lg.t3 }}; opacity: {{ lg.o3 }}; transition: transform 600ms cubic-bezier(.2,.8,.2,1), opacity 400ms">
+<g transform="translate(410.6 132.5) rotate({{ lg.r3 }})"><path d="M74.61 -9.82 L75.06 -5.31 L90.95 -3.10 L90.95 3.10 L75.06 5.31 L74.61 9.82 L73.88 14.29 L88.65 20.55 L87.05 26.53 L71.13 24.56 L69.52 28.80 L67.66 32.93 L80.31 42.79 L77.21 48.16 L62.35 42.13 L59.70 45.81 L56.83 49.32 L66.50 62.12 L62.12 66.50 L49.32 56.83 L45.81 59.70 L42.13 62.35 L48.16 77.21 L42.79 80.31 L32.93 67.66 L28.80 69.52 L24.56 71.13 L26.53 87.05 L20.55 88.65 L14.29 73.88 L9.82 74.61 L5.31 75.06 L3.10 90.95 L-3.10 90.95 L-5.31 75.06 L-9.82 74.61 L-14.29 73.88 L-20.55 88.65 L-26.53 87.05 L-24.56 71.13 L-28.80 69.52 L-32.93 67.66 L-42.79 80.31 L-48.16 77.21 L-42.13 62.35 L-45.81 59.70 L-49.32 56.83 L-62.12 66.50 L-66.50 62.12 L-56.83 49.32 L-59.70 45.81 L-62.35 42.13 L-77.21 48.16 L-80.31 42.79 L-67.66 32.93 L-69.52 28.80 L-71.13 24.56 L-87.05 26.53 L-88.65 20.55 L-73.88 14.29 L-74.61 9.82 L-75.06 5.31 L-90.95 3.10 L-90.95 -3.10 L-75.06 -5.31 L-74.61 -9.82 L-73.88 -14.29 L-88.65 -20.55 L-87.05 -26.53 L-71.13 -24.56 L-69.52 -28.80 L-67.66 -32.93 L-80.31 -42.79 L-77.21 -48.16 L-62.35 -42.13 L-59.70 -45.81 L-56.83 -49.32 L-66.50 -62.12 L-62.12 -66.50 L-49.32 -56.83 L-45.81 -59.70 L-42.13 -62.35 L-48.16 -77.21 L-42.79 -80.31 L-32.93 -67.66 L-28.80 -69.52 L-24.56 -71.13 L-26.53 -87.05 L-20.55 -88.65 L-14.29 -73.88 L-9.82 -74.61 L-5.31 -75.06 L-3.10 -90.95 L3.10 -90.95 L5.31 -75.06 L9.82 -74.61 L14.29 -73.88 L20.55 -88.65 L26.53 -87.05 L24.56 -71.13 L28.80 -69.52 L32.93 -67.66 L42.79 -80.31 L48.16 -77.21 L42.13 -62.35 L45.81 -59.70 L49.32 -56.83 L62.12 -66.50 L66.50 -62.12 L56.83 -49.32 L59.70 -45.81 L62.35 -42.13 L77.21 -48.16 L80.31 -42.79 L67.66 -32.93 L69.52 -28.80 L71.13 -24.56 L87.05 -26.53 L88.65 -20.55 L73.88 -14.29 Z" fill="rgba(201,208,211,.06)" stroke="{{ lg.c3 }}" stroke-width="2" stroke-dasharray="{{ lg.d3 }}" stroke-linejoin="round"></path><circle r="52.1" fill="none" stroke="{{ lg.c3 }}" stroke-width="1" opacity=".45"></circle><circle r="15.1" fill="#222B31" stroke="{{ lg.c3 }}" stroke-width="2"></circle><line x1="15.1" y1="0" x2="52.1" y2="0" stroke="{{ lg.c3 }}" stroke-width="2"></line></g>
+<text x="410.6" y="11.5" text-anchor="middle" font-family="Barlow, sans-serif" font-size="17" font-weight="600" fill="#F6F7F6">Creo + Windchill</text>
+<text x="410.6" y="29.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#9AA5AC">Whirlpool R&amp;D</text>
+</g><g style="transform: {{ lg.t4 }}; opacity: {{ lg.o4 }}; transition: transform 600ms cubic-bezier(.2,.8,.2,1), opacity 400ms">
+<g transform="translate(530.1 190.8) rotate({{ lg.r4 }})"><path d="M39.24 -8.96 L39.95 -4.87 L55.90 -3.27 L55.90 3.27 L39.95 4.87 L39.24 8.96 L38.11 12.95 L51.79 21.31 L48.95 27.20 L33.89 21.72 L31.47 25.10 L28.72 28.20 L37.41 41.67 L32.30 45.74 L21.11 34.27 L17.46 36.26 L13.63 37.87 L15.62 53.78 L9.26 55.23 L4.15 40.04 L0.00 40.25 L-4.15 40.04 L-9.26 55.23 L-15.62 53.78 L-13.63 37.87 L-17.46 36.26 L-21.11 34.27 L-32.30 45.74 L-37.41 41.67 L-28.72 28.20 L-31.47 25.10 L-33.89 21.72 L-48.95 27.20 L-51.79 21.31 L-38.11 12.95 L-39.24 8.96 L-39.95 4.87 L-55.90 3.27 L-55.90 -3.27 L-39.95 -4.87 L-39.24 -8.96 L-38.11 -12.95 L-51.79 -21.31 L-48.95 -27.20 L-33.89 -21.72 L-31.47 -25.10 L-28.72 -28.20 L-37.41 -41.67 L-32.30 -45.74 L-21.11 -34.27 L-17.46 -36.26 L-13.63 -37.87 L-15.62 -53.78 L-9.26 -55.23 L-4.15 -40.04 L-0.00 -40.25 L4.15 -40.04 L9.26 -55.23 L15.62 -53.78 L13.63 -37.87 L17.46 -36.26 L21.11 -34.27 L32.30 -45.74 L37.41 -41.67 L28.72 -28.20 L31.47 -25.10 L33.89 -21.72 L48.95 -27.20 L51.79 -21.31 L38.11 -12.95 Z" fill="rgba(201,208,211,.06)" stroke="{{ lg.c4 }}" stroke-width="2" stroke-dasharray="{{ lg.d4 }}" stroke-linejoin="round"></path><circle r="30.4" fill="none" stroke="{{ lg.c4 }}" stroke-width="1" opacity=".45"></circle><circle r="8.8" fill="#222B31" stroke="{{ lg.c4 }}" stroke-width="2"></circle><line x1="8.8" y1="0" x2="30.4" y2="0" stroke="{{ lg.c4 }}" stroke-width="2"></line></g>
+<text x="530.1" y="272.8" text-anchor="middle" font-family="Barlow, sans-serif" font-size="17" font-weight="600" fill="#F6F7F6">GD&amp;T Y14.5</text>
+<text x="530.1" y="290.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#9AA5AC">Drawing release</text>
+</g><g style="transform: {{ lg.t5 }}; opacity: {{ lg.o5 }}; transition: transform 600ms cubic-bezier(.2,.8,.2,1), opacity 400ms">
+<g transform="translate(630.8 141.7) rotate({{ lg.r5 }})"><path d="M53.43 -9.42 L54.01 -5.11 L69.93 -3.18 L69.93 3.18 L54.01 5.11 L53.43 9.42 L52.50 13.67 L66.80 20.93 L64.62 26.90 L49.01 23.27 L46.98 27.12 L44.66 30.81 L55.61 42.52 L51.53 47.38 L38.09 38.63 L34.87 41.56 L31.43 44.22 L37.71 58.97 L32.21 62.15 L22.58 49.33 L18.55 50.98 L14.41 52.30 L15.27 68.31 L9.02 69.42 L4.35 54.08 L0.00 54.25 L-4.35 54.08 L-9.02 69.42 L-15.27 68.31 L-14.41 52.30 L-18.55 50.98 L-22.58 49.33 L-32.21 62.15 L-37.71 58.97 L-31.43 44.22 L-34.87 41.56 L-38.09 38.63 L-51.53 47.38 L-55.61 42.52 L-44.66 30.81 L-46.98 27.12 L-49.01 23.27 L-64.62 26.90 L-66.80 20.93 L-52.50 13.67 L-53.43 9.42 L-54.01 5.11 L-69.93 3.18 L-69.93 -3.18 L-54.01 -5.11 L-53.43 -9.42 L-52.50 -13.67 L-66.80 -20.93 L-64.62 -26.90 L-49.01 -23.27 L-46.98 -27.13 L-44.66 -30.81 L-55.61 -42.52 L-51.53 -47.38 L-38.09 -38.63 L-34.87 -41.56 L-31.43 -44.22 L-37.71 -58.97 L-32.21 -62.15 L-22.58 -49.33 L-18.55 -50.98 L-14.41 -52.30 L-15.27 -68.31 L-9.02 -69.42 L-4.35 -54.08 L-0.00 -54.25 L4.35 -54.08 L9.02 -69.42 L15.27 -68.31 L14.41 -52.30 L18.55 -50.98 L22.58 -49.33 L32.21 -62.15 L37.71 -58.97 L31.43 -44.22 L34.87 -41.56 L38.09 -38.63 L51.53 -47.38 L55.61 -42.52 L44.66 -30.81 L46.98 -27.13 L49.01 -23.27 L64.62 -26.90 L66.80 -20.93 L52.50 -13.67 Z" fill="rgba(201,208,211,.06)" stroke="{{ lg.c5 }}" stroke-width="2" stroke-dasharray="{{ lg.d5 }}" stroke-linejoin="round"></path><circle r="39.1" fill="none" stroke="{{ lg.c5 }}" stroke-width="1" opacity=".45"></circle><circle r="11.3" fill="#222B31" stroke="{{ lg.c5 }}" stroke-width="2"></circle><line x1="11.3" y1="0" x2="39.1" y2="0" stroke="{{ lg.c5 }}" stroke-width="2"></line></g>
+<text x="630.8" y="41.7" text-anchor="middle" font-family="Barlow, sans-serif" font-size="17" font-weight="600" fill="#F6F7F6">Molding + DFM</text>
+<text x="630.8" y="59.7" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#9AA5AC">With toolmakers</text>
+</g><g style="transform: {{ lg.t6 }}; opacity: {{ lg.o6 }}; transition: transform 600ms cubic-bezier(.2,.8,.2,1), opacity 400ms">
+<g transform="translate(731.4 190.8) rotate({{ lg.r6 }})"><path d="M39.24 -8.96 L39.95 -4.87 L55.90 -3.27 L55.90 3.27 L39.95 4.87 L39.24 8.96 L38.11 12.95 L51.79 21.31 L48.95 27.20 L33.89 21.72 L31.47 25.10 L28.72 28.20 L37.41 41.67 L32.30 45.74 L21.11 34.27 L17.46 36.26 L13.63 37.87 L15.62 53.78 L9.26 55.23 L4.15 40.04 L0.00 40.25 L-4.15 40.04 L-9.26 55.23 L-15.62 53.78 L-13.63 37.87 L-17.46 36.26 L-21.11 34.27 L-32.30 45.74 L-37.41 41.67 L-28.72 28.20 L-31.47 25.10 L-33.89 21.72 L-48.95 27.20 L-51.79 21.31 L-38.11 12.95 L-39.24 8.96 L-39.95 4.87 L-55.90 3.27 L-55.90 -3.27 L-39.95 -4.87 L-39.24 -8.96 L-38.11 -12.95 L-51.79 -21.31 L-48.95 -27.20 L-33.89 -21.72 L-31.47 -25.10 L-28.72 -28.20 L-37.41 -41.67 L-32.30 -45.74 L-21.11 -34.27 L-17.46 -36.26 L-13.63 -37.87 L-15.62 -53.78 L-9.26 -55.23 L-4.15 -40.04 L-0.00 -40.25 L4.15 -40.04 L9.26 -55.23 L15.62 -53.78 L13.63 -37.87 L17.46 -36.26 L21.11 -34.27 L32.30 -45.74 L37.41 -41.67 L28.72 -28.20 L31.47 -25.10 L33.89 -21.72 L48.95 -27.20 L51.79 -21.31 L38.11 -12.95 Z" fill="rgba(201,208,211,.06)" stroke="{{ lg.c6 }}" stroke-width="2" stroke-dasharray="{{ lg.d6 }}" stroke-linejoin="round"></path><circle r="30.4" fill="none" stroke="{{ lg.c6 }}" stroke-width="1" opacity=".45"></circle><circle r="8.8" fill="#222B31" stroke="{{ lg.c6 }}" stroke-width="2"></circle><line x1="8.8" y1="0" x2="30.4" y2="0" stroke="{{ lg.c6 }}" stroke-width="2"></line></g>
+<text x="731.4" y="272.8" text-anchor="middle" font-family="Barlow, sans-serif" font-size="17" font-weight="600" fill="#F6F7F6">Harita Tech Serv</text>
+<text x="731.4" y="290.8" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#9AA5AC">Design Engineer, now</text>
+</g><g style="transform: {{ lg.t7 }}; opacity: {{ lg.o7 }}; transition: transform 600ms cubic-bezier(.2,.8,.2,1), opacity 400ms">
+<g transform="translate(813.2 150.9) rotate({{ lg.r7 }})"><path d="M32.12 -8.61 L32.92 -4.68 L48.89 -3.33 L48.89 3.33 L32.92 4.68 L32.12 8.61 L30.85 12.40 L44.00 21.56 L40.67 27.33 L26.17 20.52 L23.51 23.51 L20.52 26.17 L27.33 40.67 L21.56 44.00 L12.40 30.85 L8.61 32.12 L4.68 32.92 L3.33 48.89 L-3.33 48.89 L-4.68 32.92 L-8.61 32.12 L-12.40 30.85 L-21.56 44.00 L-27.33 40.67 L-20.52 26.17 L-23.51 23.51 L-26.17 20.52 L-40.67 27.33 L-44.00 21.56 L-30.85 12.40 L-32.12 8.61 L-32.92 4.68 L-48.89 3.33 L-48.89 -3.33 L-32.92 -4.68 L-32.12 -8.61 L-30.85 -12.40 L-44.00 -21.56 L-40.67 -27.33 L-26.17 -20.52 L-23.51 -23.51 L-20.52 -26.17 L-27.33 -40.67 L-21.56 -44.00 L-12.40 -30.85 L-8.61 -32.12 L-4.68 -32.92 L-3.33 -48.89 L3.33 -48.89 L4.68 -32.92 L8.61 -32.12 L12.40 -30.85 L21.56 -44.00 L27.33 -40.67 L20.52 -26.17 L23.51 -23.51 L26.17 -20.52 L40.67 -27.33 L44.00 -21.56 L30.85 -12.40 Z" fill="rgba(201,208,211,.06)" stroke="{{ lg.c7 }}" stroke-width="2" stroke-dasharray="{{ lg.d7 }}" stroke-linejoin="round"></path><circle r="26.0" fill="none" stroke="{{ lg.c7 }}" stroke-width="1" opacity=".45"></circle><circle r="8.0" fill="#222B31" stroke="{{ lg.c7 }}" stroke-width="2"></circle><line x1="8.0" y1="0" x2="26.0" y2="0" stroke="{{ lg.c7 }}" stroke-width="2"></line></g>
+<text x="813.2" y="71.9" text-anchor="middle" font-family="Barlow, sans-serif" font-size="17" font-weight="600" fill="#F6F7F6">Your product</text>
+<text x="813.2" y="89.9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#9AA5AC">Next gear</text>
+</g>
+</svg>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px; margin-top: 28px; align-items: start">
+<div role="group" aria-label="Choose a skill" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ skills }}" as="k" hint-placeholder-count="8">
+<button type="button" data-on-click="{{ k.pick }}" aria-pressed="{{ k.pressed }}" style="min-height: 44px; padding: 0 14px; border: 1.5px solid {{ k.border }}; background: {{ k.bg }}; color: {{ k.fg }}; font: 500 0.95rem Barlow, sans-serif; cursor: pointer; transition: background 200ms">{{ k.name }}</button>
+</sc-for>
+</div>
+<div aria-live="polite" style="border-left: 4px solid #F2685C; padding: 6px 0 6px 22px; min-height: 120px">
+<p style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 1.9rem; line-height: 1.1; color: #F6F7F6">{{ skill.name }}</p>
+<p style="margin: 8px 0 0; font-size: 1.1rem; max-width: 34rem">{{ skill.how }}</p>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 0; margin-top: 40px; border-top: 1px solid #4F5A63">
+<div style="padding: 20px 20px 0 0"><h3 style="margin: 0 0 6px; font-size: 1.1rem; color: #F6F7F6">I cross disciplines</h3><p style="margin: 0; color: #C9D0D3">Manufacturing to supply chain to product design, carrying each skill into the next.</p></div>
+<div style="padding: 20px 20px 0 0"><h3 style="margin: 0 0 6px; font-size: 1.1rem; color: #F6F7F6">I learn by building</h3><p style="margin: 0; color: #C9D0D3">My final‑year machine needed an app, so I developed one in Android.</p></div>
+<div style="padding: 20px 20px 0 0"><h3 style="margin: 0 0 6px; font-size: 1.1rem; color: #F6F7F6">I learn on live products</h3><p style="margin: 0; color: #C9D0D3">Creo, Windchill, GD&amp;T and DFM, applied to parts headed for mass production.</p></div>
+<div style="padding: 20px 20px 0 0"><h3 style="margin: 0 0 6px; font-size: 1.1rem; color: #F6F7F6">Always curious</h3><p style="margin: 0; color: #C9D0D3">A Rutgers supply chain certification, elementary French, and regional and district quiz titles.</p></div>
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE AS REVISION HISTORY -->
+<section id="revisions" style="max-width: 1320px; margin: 0 auto; padding: 72px 16px 40px">
+<h2 style="margin: 0 0 8px; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1">Revision history</h2>
+<p style="margin: 0 0 32px; font-size: 1.15rem; max-width: 38rem">Newest first. Each revision added a new discipline, learned on the job.</p>
+<div style="overflow-x: auto; border: 1.5px solid #1B2227; background: #FFFFFF">
+<table style="width: 100%; min-width: 720px; border-collapse: collapse">
+<caption style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Career revision history</caption>
+<thead><tr style="background: #1B2227; color: #F6F7F6; text-align: left"><th scope="col" style="padding: 10px 16px; width: 70px">Rev</th><th scope="col" style="padding: 10px 16px; width: 170px">Date</th><th scope="col" style="padding: 10px 16px">Change</th><th scope="col" style="padding: 10px 16px; width: 26%">Added</th></tr></thead>
+<tbody>
+<tr class="pop" style="border-bottom: 1px solid #DCE1E3; vertical-align: top; background: #FBEDEB"><td style="padding: 14px 16px"><span style="display: inline-flex; width: 30px; height: 26px; align-items: center; justify-content: center; background: #B3261E; color: #FFFFFF; clip-path: polygon(50% 0, 100% 100%, 0 100%); padding-top: 6px; font-weight: 700; font-size: 0.85rem">D</span></td><td style="padding: 14px 16px; font-weight: 600">Nov 2026 – present</td><td style="padding: 14px 16px; font-weight: 600">Design Engineer, Harita Tech Serv, Bangalore.</td><td style="padding: 14px 16px">Current release</td></tr>
+<tr class="pop" style="border-bottom: 1px solid #DCE1E3; vertical-align: top"><td style="padding: 14px 16px"><span style="display: inline-flex; width: 30px; height: 26px; align-items: center; justify-content: center; background: #1B2227; color: #FFFFFF; clip-path: polygon(50% 0, 100% 100%, 0 100%); padding-top: 6px; font-weight: 700; font-size: 0.85rem">C</span></td><td style="padding: 14px 16px">Oct 2025 – Nov 2026</td><td style="padding: 14px 16px">CAD Engineer, R&amp;D, Whirlpool of India, Pondicherry (via Runiks Technologies). Led the Mini‑Ace remodel; helped design and prototype the HA‑Free Flow front loader’s console, tabletop and enclosures.</td><td style="padding: 14px 16px">Creo, Windchill, GD&amp;T, injection molding, DFM</td></tr>
+<tr class="pop" style="border-bottom: 1px solid #DCE1E3; vertical-align: top"><td style="padding: 14px 16px"><span style="display: inline-flex; width: 30px; height: 26px; align-items: center; justify-content: center; background: #1B2227; color: #FFFFFF; clip-path: polygon(50% 0, 100% 100%, 0 100%); padding-top: 6px; font-weight: 700; font-size: 0.85rem">B</span></td><td style="padding: 14px 16px">Apr – Sep 2025</td><td style="padding: 14px 16px">Engineering services intern, Hi‑Tech Arai, Madurai. Purchase analysis and master production scheduling.</td><td style="padding: 14px 16px">Supply chain, cost, capacity</td></tr>
+<tr class="pop" style="vertical-align: top"><td style="padding: 14px 16px"><span style="display: inline-flex; width: 30px; height: 26px; align-items: center; justify-content: center; background: #1B2227; color: #FFFFFF; clip-path: polygon(50% 0, 100% 100%, 0 100%); padding-top: 6px; font-weight: 700; font-size: 0.85rem">A</span></td><td style="padding: 14px 16px">2017 – 2021</td><td style="padding: 14px 16px">B.E. Manufacturing, College of Engineering, Guindy (CGPA 7.46). Final year: a physiotherapy machine for leg‑fracture patients, run from an Android app.</td><td style="padding: 14px 16px">Mechanisms, safety design</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- SKILLS + PERSON -->
+<section id="notes" style="max-width: 1320px; margin: 0 auto; padding: 72px 16px 96px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); border: 1.5px solid #1B2227; background: #FFFFFF">
+<div style="padding: 32px; border-right: 1px solid #BFC6CA">
+<h2 style="margin: 0 0 20px; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(2.25rem, 4vw, 3.25rem); line-height: 1">Drawing notes: how I work</h2>
+<ol style="margin: 0; padding-left: 1.4rem; display: flex; flex-direction: column; gap: 10px; font-size: 1.08rem">
+<li>Start from the customer’s need, not the old part.</li>
+<li>Model in Creo, mold‑ready from day one.</li>
+<li>Rework the design from DFM reports with suppliers and toolmakers.</li>
+<li>Release drawings with GD&amp;T to ASME Y14.5 and a tolerance stack‑up.</li>
+<li>Take the ECO through Windchill, then support the factory.</li>
+</ol>
+</div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 18px; background: #F3F5F5">
+<h3 style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 1.8rem; line-height: 1.1">Specification</h3>
+<div style="display: grid; grid-template-columns: 130px minmax(0, 1fr); row-gap: 10px; column-gap: 16px">
+<span style="color: #4F5A63">CAD</span><span>Creo, CATIA, SolidWorks</span>
+<span style="color: #4F5A63">PLM</span><span>Windchill, ECO and release process</span>
+<span style="color: #4F5A63">Manufacturing</span><span>Plastic part design, injection molding, sheet metal, DFM</span>
+<span style="color: #4F5A63">Drawings</span><span>GD&amp;T to ASME Y14.5, tolerance stack‑up</span>
+<span style="color: #4F5A63">Certified</span><span>Supply Chain Logistics, Rutgers University</span>
+<span style="color: #4F5A63">Languages</span><span>English, Tamil, Hindi, elementary French</span>
+<span style="color: #4F5A63">Off the clock</span><span>District quiz champion, marathon runner, handball player</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="publish" class="grid" style="padding: 96px 16px">
+<svg viewBox="0 0 420 190" role="img" aria-label="A belt drive: a large pulley drives a small pulley at twice the speed" style="display: block; width: min(420px, 100%); height: auto; margin: 0 auto 40px">
+<path d="M100 40 L330 65 A25 25 0 0 1 330 115 L100 140 A50 50 0 0 1 100 40 Z" fill="none" stroke="#F2685C" stroke-width="5" stroke-dasharray="10 6" stroke-dashoffset="{{ belt.off }}"></path>
+<g transform="translate(100 90) rotate({{ belt.r1 }})" stroke="#E6EAEA" stroke-width="2" fill="none"><circle r="44"></circle><circle r="8"></circle><line x1="8" y1="0" x2="44" y2="0"></line><line x1="-8" y1="0" x2="-44" y2="0"></line><line x1="0" y1="8" x2="0" y2="44"></line><line x1="0" y1="-8" x2="0" y2="-44"></line></g>
+<g transform="translate(330 90) rotate({{ belt.r2 }})" stroke="#E6EAEA" stroke-width="2" fill="none"><circle r="20"></circle><circle r="5"></circle><line x1="5" y1="0" x2="20" y2="0"></line><line x1="-5" y1="0" x2="-20" y2="0"></line></g>
+<text x="210" y="182" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#9AA5AC">Belt drive, 1 : 2</text>
+</svg>
+<div role="region" aria-labelledby="pubtitle" style="max-width: 640px; margin: 0 auto; background: #F3F5F5; border: 1.5px solid #1B2227; box-shadow: 10px 10px 0 #F2685C">
+<div style="padding: 8px 14px; background: #1B2227; color: #E6EAEA; font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 0.85rem">Contact</div>
+<div style="padding: 32px">
+<h2 id="pubtitle" style="margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 0.95">Let’s talk about your next part.</h2>
+<p style="margin: 14px 0 26px; font-size: 1.1rem">Based in Bangalore.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sponmuthuramalingam@gmail.com&amp;su=Design%20Engineer%20opportunity" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #B3261E; color: #FFFFFF; text-decoration: none; font-weight: 600">Email</a>
+<a href="tel:+919629599988" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1.5px solid #1B2227; text-decoration: none; font-weight: 600">+91 96295 99988</a>
+<a href="https://www.linkedin.com/in/sponmuthuramalingam" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border: 1.5px solid #1B2227; text-decoration: none; font-weight: 600"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"></path></svg>LinkedIn</a>
+<a href="https://github.com/Ponmuthu-Handling" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border: 1.5px solid #1B2227; text-decoration: none; font-weight: 600"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5z"></path></svg>GitHub</a>
+</div>
+<p style="margin: 24px 0 0; font-size: 0.92rem; color: #4F5A63">sponmuthuramalingam@gmail.com</p>
+</div>
+</div>
+</section>
+
+</div>
+</template>
+<script>
+(function () {
+  var HOLE = /\{\{\s*([^}]+?)\s*\}\}/g;
+  var WHOLE = /^\s*\{\{\s*([^}]+?)\s*\}\}\s*$/;
+  function look(path, ctx) {
+    path = path.trim();
+    if (path === 'true') return true;
+    if (path === 'false') return false;
+    if (/^-?\d+(\.\d+)?$/.test(path)) return Number(path);
+    var parts = path.split('.'), o = ctx;
+    for (var i = 0; i < parts.length; i++) { if (o == null) return undefined; o = o[parts[i]]; }
+    return o;
+  }
+  function interp(str, ctx) {
+    return str.replace(HOLE, function (_, p) { var v = look(p, ctx); return v == null ? '' : String(v); });
+  }
+  function inst(tpl) {
+    var nodes = [], ups = [];
+    if (tpl.nodeType === 3) {
+      if (!/\{\{/.test(tpl.nodeValue)) { nodes.push(tpl.cloneNode(false)); return { nodes: nodes, update: function () {} }; }
+      var t = document.createTextNode(''), last;
+      return { nodes: [t], update: function (ctx) { var v = interp(tpl.nodeValue, ctx); if (v !== last) { t.nodeValue = v; last = v; } } };
+    }
+    if (tpl.nodeType !== 1) return { nodes: [], update: function () {} };
+    var tag = tpl.localName;
+    if (tag === 'sc-for') {
+      var listExpr = tpl.getAttribute('list'), as = tpl.getAttribute('as') || 'item';
+      var start = document.createComment('for'), end = document.createComment('/for');
+      var items = [];
+      return { nodes: [start, end], update: function (ctx) {
+        var arr = look(listExpr.replace(HOLE, '$1'), ctx) || [];
+        while (items.length > arr.length) { items.pop().nodes.forEach(function (n) { n.parentNode && n.parentNode.removeChild(n); }); }
+        while (items.length < arr.length) {
+          var kids = Array.prototype.map.call(tpl.childNodes, inst);
+          var it = { nodes: [], ups: kids };
+          kids.forEach(function (k) { k.nodes.forEach(function (n) { it.nodes.push(n); end.parentNode.insertBefore(n, end); }); });
+          items.push(it);
+        }
+        items.forEach(function (it, i) {
+          var c = Object.create(ctx); c[as] = arr[i]; c.$index = i;
+          it.ups.forEach(function (u) { u.update(c); });
+        });
+      } };
+    }
+    if (tag === 'sc-if') {
+      var expr = tpl.getAttribute('value');
+      var s = document.createComment('if'), e = document.createComment('/if');
+      var live = null;
+      return { nodes: [s, e], update: function (ctx) {
+        var on = !!look(expr.replace(HOLE, '$1'), ctx);
+        if (on && !live) {
+          live = Array.prototype.map.call(tpl.childNodes, inst);
+          live.forEach(function (k) { k.nodes.forEach(function (n) { e.parentNode.insertBefore(n, e); }); });
+        } else if (!on && live) {
+          live.forEach(function (k) { k.nodes.forEach(function (n) { n.parentNode && n.parentNode.removeChild(n); }); });
+          live = null;
+        }
+        if (live) live.forEach(function (k) { k.update(ctx); });
+      } };
+    }
+    var el = tpl.cloneNode(false);
+    Array.prototype.slice.call(tpl.attributes).forEach(function (at) {
+      var name = at.name, val = at.value;
+      if (name.indexOf('data-on-') === 0) {
+        var evt = name.slice(8), m = val.match(WHOLE), fn = null;
+        el.removeAttribute(name);
+        el.addEventListener(evt, function (ev) { if (typeof fn === 'function') fn(ev); });
+        ups.push(function (ctx) { fn = look(m[1], ctx); });
+        return;
+      }
+      if (!/\{\{/.test(val)) return;
+      var lastA;
+      ups.push(function (ctx) {
+        var w = val.match(WHOLE), v = w ? look(w[1], ctx) : interp(val, ctx);
+        v = v == null ? '' : String(v);
+        if (v !== lastA) { el.setAttribute(name, v); lastA = v; }
+      });
+    });
+    var kids = Array.prototype.map.call(tpl.childNodes, inst);
+    kids.forEach(function (k) { k.nodes.forEach(function (n) { el.appendChild(n); }); });
+    return { nodes: [el], update: function (ctx) { ups.forEach(function (u) { u(ctx); }); kids.forEach(function (k) { k.update(ctx); }); } };
+  }
+
+  var root, comp, queued = false;
+  function render() { queued = false; root.update(comp.renderVals()); }
+  window.DCLogic = function (props) { this.props = props || {}; this.state = {}; };
+  window.DCLogic.prototype.setState = function (p) {
+    var next = typeof p === 'function' ? p(this.state, this.props) : p;
+    this.state = Object.assign({}, this.state, next);
+    if (!queued && root) { queued = true; requestAnimationFrame(render); }
+  };
+  window.DCLogic.prototype.forceUpdate = function () { if (!queued && root) { queued = true; requestAnimationFrame(render); } };
+  window.__mount = function (Component) {
+    comp = new Component({});
+    var tpl = document.getElementById('tpl').content;
+    var mountEl = document.getElementById('app');
+    var parts = Array.prototype.map.call(tpl.childNodes, inst);
+    root = { update: function (ctx) { parts.forEach(function (p) { p.update(ctx); }); } };
+    parts.forEach(function (p) { p.nodes.forEach(function (n) { mountEl.appendChild(n); }); });
+    render();
+    if (comp.componentDidMount) comp.componentDidMount();
+  };
+})();
+</script>
+<script>
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { sel: 'now', spin: true, exploded: false, part: 'frame', a: 0 };
+  }
+  componentDidMount() {
+    try {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { this.setState({ spin: false, a: 300 }); return; }
+    } catch (e) {}
+    let last = performance.now();
+    let acc = 0;
+    const loop = (now) => {
+      this.raf = requestAnimationFrame(loop);
+      const dt = Math.min(now - last, 100);
+      last = now;
+      if (this.state.spin === false) return;
+      acc += dt;
+      if (acc < 33) return;
+      this.setState({ a: ((this.state.a || 0) + 0.05 * acc) % 7200 });
+      acc = 0;
+    };
+    this.raf = requestAnimationFrame(loop);
+  }
+  componentWillUnmount() {
+    if (this.raf) cancelAnimationFrame(this.raf);
+  }
+  gearPath(n, m) {
+    const r = m * n / 2, ra = r + m, rf = r - 1.25 * m, p = 2 * Math.PI / n;
+    const pts = [];
+    for (let k = 0; k < n; k++) {
+      const c = k * p;
+      [[rf, c - 0.5 * p], [rf, c - 0.27 * p], [ra, c - 0.13 * p], [ra, c + 0.13 * p], [rf, c + 0.27 * p]].forEach((q) => {
+        pts.push((q[0] * Math.cos(q[1])).toFixed(2) + ' ' + (q[0] * Math.sin(q[1])).toFixed(2));
+      });
+    }
+    return 'M' + pts.join(' L') + ' Z';
+  }
+  renderVals() {
+    const s = this.state || {};
+    const sel = s.sel || 'now';
+    const spin = s.spin !== false;
+    const FEATS = [
+      { id: 'now', kind: 'job', current: true, type: 'Current role', label: 'Harita Tech Serv', role: 'Design Engineer, Bangalore', date: 'Nov 2026 – present', text: 'Design Engineer in Bangalore, bringing a year of washing machine product design from Whirlpool R&D.', note: 'Current role.' },
+      { id: 'cad', kind: 'job', type: 'Role', label: 'Whirlpool of India R&D', role: 'CAD Engineer, Pondicherry', date: 'Oct 2025 – Nov 2026', text: 'Plastic and sheet metal parts in Creo; GD&T drawings, ECOs and releases in Windchill PLM.', note: 'Via Runiks Technologies.' },
+      { id: 'miniace', kind: 'child', type: 'Project at Whirlpool', label: 'Mini‑Ace remodel', role: 'Semi‑automatic washer', date: '23 parts, −10% BOM', text: '23 parts remodelled, 10% off the BOM, zero detergent patches. Lint filter, inlet, spin basket, balance ring and lid hinge all reworked.', note: 'Take it apart in the teardown below.' },
+      { id: 'freeflow', kind: 'child', type: 'Project at Whirlpool', label: 'HA‑Free Flow', role: 'Front‑load washer', date: 'Prototype validated', text: 'A new front‑load washer. I helped design the console, tabletop and enclosures; built and validated the prototype.', note: 'DFM closed out with suppliers.' },
+      { id: 'supply', kind: 'job', type: 'Internship', label: 'Hi‑Tech Arai', role: 'Engineering services intern, Madurai', date: 'Apr – Sep 2025', text: 'Purchase analysis and master production scheduling with the sales and supply chain teams.', note: 'Why my designs respect cost and capacity.' },
+      { id: 'edu', kind: 'edu', type: 'Education', label: 'B.E. Manufacturing', role: 'College of Engineering, Guindy', date: '2017 – 2021', text: 'CGPA 7.46. Final year: a physiotherapy machine for leg‑fracture patients, with an Android app to run it.', note: 'The foundation.' },
+      { id: 'human', kind: 'other', type: 'Interests', label: 'Off the clock', role: 'Quizzing, marathons, handball', date: '', text: 'Regional and district quiz titles, marathons and handball. I speak English, Tamil, Hindi and some French.', note: 'Curious by habit.' }
+    ];
+    const shape = { job: [14, '50%', 0], child: [10, '2px', 0], edu: [12, '2px', 45], other: [12, '50%', 0] };
+    const deco = (f) => {
+      const on = f.id === sel;
+      const sh = shape[f.kind];
+      return {
+        ...f,
+        pressed: on,
+        current: !!f.current,
+        ml: f.kind === 'child' ? 22 : 0,
+        fs: f.kind === 'child' ? '0.95rem' : '1.02rem',
+        bg: on ? '#FFFFFF' : 'transparent',
+        border: on ? '#1B2227' : 'transparent',
+        shadow: on ? '4px 4px 0 #B3261E' : 'none',
+        ns: sh[0], nr: sh[1], rot: sh[2],
+        nc: on ? '#B3261E' : '#1B2227',
+        nf: on ? '#B3261E' : (f.current ? '#1B2227' : '#F3F5F5'),
+        pick: () => this.setState({ sel: f.id })
+      };
+    };
+    const feats = FEATS.filter((f) => f.kind !== 'other').map(deco);
+    const others = FEATS.filter((f) => f.kind === 'other').map(deco);
+    const cur = FEATS.find((f) => f.id === sel) || FEATS[0];
+
+    const ex = !!s.exploded;
+    const psel = s.part || 'frame';
+    const PARTS = [
+      { id: 'frame', name: 'Top frame, tub and base', did: 'Remodelled the core structure of the baseline machine, then twenty more parts around it.' },
+      { id: 'dispenser', name: 'Detergent dispenser', did: 'Redesigned the Dynamix dispenser until no detergent patches were left on clothes.' },
+      { id: 'inlet', name: 'Inlet system', did: 'Fewer, simpler parts. New splash protector, water selector and base water passage for better flow.' },
+      { id: 'basket', name: 'Spin basket and balance ring', did: 'Analysed the weight and remodelled both for better spin performance.' },
+      { id: 'lint', name: 'Lint filter', did: 'Redesigned to catch lint more efficiently.' },
+      { id: 'hinge', name: 'Actuator hinge and bracket', did: 'Reworked lid opening and closing distances to meet Indian and global standards.' }
+    ];
+    const off = {
+      inlet: [0, -150], frame: [0, -100], dispenser: [-150, -120], hinge: [120, -120],
+      basket: [0, -40], tub: [0, 60], lint: [130, 60], base: [0, 120]
+    };
+    const t = {};
+    Object.keys(off).forEach((k) => {
+      const v = ex ? off[k] : [0, 0];
+      t[k] = 'translate(' + v[0] + 'px, ' + v[1] + 'px)';
+    });
+    const c = {};
+    PARTS.forEach((p) => { c[p.id] = p.id === psel ? '#F2685C' : '#C9D0D3'; });
+    const parts = PARTS.map((p) => ({
+      ...p,
+      pressed: p.id === psel,
+      bg: p.id === psel ? '#F2685C' : 'transparent',
+      fg: p.id === psel ? '#1B2227' : '#E6EAEA',
+      border: p.id === psel ? '#F2685C' : '#6B767E',
+      pick: () => this.setState({ part: p.id, exploded: true })
+    }));
+    const part = PARTS.find((p) => p.id === psel) || PARTS[0];
+
+    if (!this.gp) {
+      const p = Math.PI * 6;
+      let rk = 'M0 112 L0 97.5';
+      for (let k = 0; k * p < 1200; k++) {
+        const cx = (k + 0.5) * p;
+        rk += ' L' + (cx - 0.35 * p).toFixed(2) + ' 97.5 L' + (cx - 0.15 * p).toFixed(2) + ' 84 L' + (cx + 0.15 * p).toFixed(2) + ' 84 L' + (cx + 0.35 * p).toFixed(2) + ' 97.5';
+      }
+      rk += ' L1200 97.5 L1200 112 Z';
+      this.gp = { A: this.gearPath(12, 8), B: this.gearPath(24, 8), C: this.gearPath(16, 8), P: this.gearPath(12, 6), K: this.gearPath(10, 5), rack: rk };
+    }
+    const a = s.a || 0;
+    const rotA = a, rotB = 165 - a / 2, rotC = 68.75 + a * 0.75;
+    const th = rotB * Math.PI / 180;
+    const pinX = 330 + 56 * Math.cos(th), pinY = 250 + 56 * Math.sin(th);
+    const wristX = pinX + Math.sqrt(170 * 170 - Math.pow(56 * Math.sin(th), 2));
+    const ct = a * 1.5 * Math.PI / 180;
+    const plateY = 230 + 30 * Math.sin(ct - Math.PI / 2 + Math.PI / 2) - 12;
+    let sp = 'M200 96';
+    const sTop = 96, sBot = plateY;
+    for (let i = 1; i <= 8; i++) {
+      const y = sTop + (sBot - sTop) * i / 8;
+      sp += ' L' + (i === 8 ? 200 : (i % 2 ? 230 : 170)) + ' ' + y.toFixed(2);
+    }
+    const camObj = { rot: (a * 1.5).toFixed(2), plateY: plateY.toFixed(2), rodY: (plateY - 170).toFixed(2), spring: sp, labelY: (plateY + 10).toFixed(2) };
+    const rx = 600 + 520 * Math.sin(a * 0.3 * Math.PI / 180);
+    const rp = { x: rx.toFixed(2), rot: (rx / 36 * 180 / Math.PI).toFixed(2) };
+    const beltObj = { r1: a.toFixed(2), r2: (a * 2).toFixed(2), off: (-(a * Math.PI / 180) * 50).toFixed(2) };
+    const LN = [20, 12, 16, 24, 14, 18, 14, 12];
+    const LOFF = [0.000, 185.667, 232.500, 169.167, 230.571, 164.444, 220.857, 181.000];
+    const SK = [
+      { name: 'Mechanisms', how: 'B.E. Manufacturing at College of Engineering, Guindy, 2017 to 2021. The datum everything else meshes with.' },
+      { name: 'Android app', how: 'My final‑year physiotherapy machine needed a control app, so I developed one in Android, well outside a manufacturing syllabus.' },
+      { name: 'Supply chain', how: 'Completed Rutgers University’s Supply Chain Logistics course on Coursera, then put it to work planning production at Hi‑Tech Arai.' },
+      { name: 'Creo + Windchill', how: 'At Whirlpool R&D I modelled parts in Creo and ran CAD revisions, ECOs and releases through Windchill PLM.' },
+      { name: 'GD&T Y14.5', how: 'Released 2D drawings to ASME Y14.5, with tolerance stack‑up checks for manufacturing fit.' },
+      { name: 'Molding + DFM', how: 'Checked injection‑molding feasibility and reworked designs from DFM reports with toolmakers and suppliers.' },
+      { name: 'Harita Tech Serv', how: 'Now putting all of it to work as a Design Engineer at Harita Tech Serv, Bangalore.' },
+      { name: 'Your product', how: 'The next gear. Whatever your product needs me to learn, this is where it meshes in.' }
+    ];
+    const lsel = s.lsel == null ? 3 : s.lsel;
+    const lph = (a % 1200) / 1200;
+    const engaged = s.spin === false ? 7 : (lph > 0.92 ? 1 : Math.min(7, 1 + Math.floor(lph / 0.1)));
+    const lg = {};
+    LN.forEach((n, i) => {
+      const ghost = i === 7;
+      const on = !ghost && i < engaged;
+      lg['r' + i] = (on ? LOFF[i] + (i % 2 ? -1 : 1) * a * 0.6 * LN[0] / n : LOFF[i]).toFixed(2);
+      lg['t' + i] = on ? 'translate(0px, 0px)' : (ghost ? 'translate(34px, 0px)' : 'translate(0px, -34px)');
+      lg['o' + i] = on ? 1 : (ghost ? 0.9 : 0.3);
+      lg['d' + i] = on ? 'none' : '6 5';
+      lg['c' + i] = i === lsel ? '#F2685C' : (ghost ? '#F2685C' : '#C9D0D3');
+    });
+    const skills = SK.map((k, i) => ({
+      ...k,
+      pressed: i === lsel,
+      bg: i === lsel ? '#F2685C' : 'transparent',
+      fg: i === lsel ? '#1B2227' : '#E6EAEA',
+      border: i === lsel ? '#F2685C' : '#6B767E',
+      pick: () => this.setState({ lsel: i })
+    }));
+    const skill = SK[lsel];
+    const ph = (a % 600) / 600;
+    const ek = 1 - Math.pow(1 - Math.min(1, ph / 0.45), 3);
+    const e2 = ph < 0.45 ? ek : (ph < 0.92 ? 1 : 1 - (ph - 0.92) / 0.08);
+    const gv = 100 - 10 * e2;
+    const gang = Math.PI + (gv - 80) / 20 * Math.PI;
+    const cnt = Math.round(23 * e2);
+    const gap = 30 * (1 - e2);
+    const res = {
+      nx: (150 + 74 * Math.cos(gang)).toFixed(2), ny: (112 + 74 * Math.sin(gang)).toFixed(2), v: gv.toFixed(1),
+      grot: (e2 * 720).toFixed(1), tensY: -Math.floor(cnt / 10) * 64, unitsY: -(cnt % 10) * 64,
+      jaw: (gap * 5).toFixed(2), read: gap.toFixed(2)
+    };
+    return {
+      lg, skills, skill,
+      res,
+      cam: camObj, rp, belt: beltObj,
+      feats, others, cur, t, c, parts, part,
+      gp: this.gp,
+      rotA: rotA.toFixed(2), rotB: rotB.toFixed(2), rotC: rotC.toFixed(2),
+      pinX: pinX.toFixed(2), pinY: pinY.toFixed(2), wristX: wristX.toFixed(2),
+      pistonX: (wristX - 14).toFixed(2), ringX: (wristX + 26).toFixed(2),
+      spinState: spin ? 'running' : 'paused',
+      spinLabel: spin ? 'Pause the mechanism' : 'Run the mechanism',
+      toggleSpin: () => this.setState({ spin: !spin }),
+      explodeLabel: ex ? 'Put it back together' : 'Explode the assembly',
+      toggleExplode: () => this.setState({ exploded: !ex })
+    };
+  }
+}
+
+window.__mount(Component);
+</script>
+</body>
+</html>
